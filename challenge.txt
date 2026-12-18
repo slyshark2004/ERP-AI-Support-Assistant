@@ -1,0 +1,35 @@
+# type|source|module|description
+direct|T-10001|finance|We cannot book a supplier invoice in September since the accountants already closed that period.
+direct|T-10038|inventory|Our serial numbers lose the zeros at the beginning when read from Excel.
+direct|T-10042|sales|The text on one customer's printed invoice is French instead of English. Monetary figures look fine.
+direct|T-10048|procurement|My substitute in purchasing can view approved requisitions but lacks the option to create a PO.
+direct|T-10052|hr_payroll|The salary statement still carries our former corporate logo despite the rebrand.
+direct|T-10057|other|Whenever I log back in it defaults to the wrong company even though switching organizations works.
+direct|T-10037|inventory|Inspection is complete but the goods remain in quality hold awaiting signoff.
+direct|T-10030|finance|Today's incoming receipts are absent from bank reconciliation when filtering by value date.
+direct|T-10044|sales|The draft shipment contains a fractional carton quantity although we sell only whole cartons.
+direct|T-10046|procurement|PRC-GR-072 during receipt creation. The previous unposted draft still owns that row.
+direct|T-10051|hr_payroll|Employee transfer saved yesterday but directory still lists her old department. No confirmation yet.
+direct|T-10055|other|Portal shows the previous date for issues submitted just past midnight with UTC in my profile.
+direct|MOD-INVENTORY|inventory|The lettering on our shelf labels is tiny. Can we increase the font before printing the batch?
+direct|MOD-FINANCE|finance|An expense claim came back to me with no indication of why it was returned.
+direct|MOD-SALES|sales|Our delivery note omits the telephone number for the drop-off contact.
+direct|MOD-PROCUREMENT|procurement|How should the buyer compare supplier quotes when vendors price different pack sizes?
+direct|MOD-HR_PAYROLL|hr_payroll|The badge preview leaves the staff member's preferred name empty.
+dev|T-10039|inventory|The same pallet sticker keeps reprinting despite successful printer acknowledgements. INV-LBL-208.
+dev|T-10034|finance|Allocating an overseas currency receipt repeatedly leaves a penny outstanding on version 9.2.6.
+dev|T-10043|sales|SAL-SAVE-502 created duplicate sales drafts even though the browser submitted a single request.
+dev|T-10049|procurement|The purchase order PDF drops its final lines since upgrading. PRC-PDF-116.
+dev|T-10058|other|Scheduled exports have been stuck preparing since upgrade but I can download on demand.
+dev|T-10053|hr_payroll|Attendance doubled on retry with HR-ATT-206. Source punches are single and payroll unapproved.
+unclear|-|other|Something broke
+unclear|-|finance|Bank file failed but I do not have a sample or the error.
+unclear|-|sales|SAL-EINV-401 on electronic invoice. Unsure whether login works or the service is online.
+manual|-|other|Please schedule training on our ERP for the night shift.
+manual|-|other|We need a quotation for extending our software licence by a year.
+manual|-|other|Develop a new integration to our courier's web portal.
+manual|-|other|The office VPN refuses connections on my home WiFi.
+unknown|-|finance|Bank reconciliation crashes with FIN-XYZ-789 on encrypted statements only.
+unknown|-|inventory|Our warehouse map rotates ninety degrees every time I zoom in on a bin.
+unknown|-|sales|Sales quote QR codes scan as a URL belonging to an unrelated website.
+unknown|-|hr_payroll|The payslip viewer accessibility reader announces each digit backwards.
